@@ -1,0 +1,3 @@
+- [ ] Observer role to scan beacons
+- [ ] Concurrent broadcast and peripheral role. Router reads broadcasts from switch board (broadcasts contains RSSI of all the ble beacons) and also connected to the switch board at the same time. Mobile app communicates to the switch board through router.
+- [ ] If the router is not present, connect directly to the switch board.
