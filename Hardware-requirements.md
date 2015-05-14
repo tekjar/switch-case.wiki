@@ -8,8 +8,10 @@ REQUIREMENTS
 
 1. The final switch board should be pluggable with our chip.
 
-1. Should contain gpio pins so that we can control it with our chip
+2. Should contain gpio pins so that we can control it with our chip
 
-2. 4 switches + 1 socket + regulator
+3. 4 switches + 1 socket + regulator
 
-3. Beautiful and LED backlit
+4. capacitive touch
+
+5. Beautiful and LED backlit
