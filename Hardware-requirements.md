@@ -6,12 +6,18 @@ http://www.alibaba.com/product-detail/Glass-panel-touch-screen-switch-board_6019
 
 REQUIREMENTS
 
-1. The final switch board should be pluggable with our chip.
+1. The final switch board should be operated with nrf51822 with support for device firmware update(DFU) over the air(OTA)
 
-2. Should contain gpio pins so that we can control it with our chip
+2. Should get state information. I.e. If the switch is turned on/off manually, the firmware should be able to enquire it so that mobile app can sync the change.
 
-3. 4 switches + 1 socket + regulator
+3. 4 switches + 1 socket + (regulator to a switch for fan speed control if possible)
 
 4. capacitive touch
 
 5. Beautiful and LED backlit
+
+REFERENCE DESIGNS:
+
+http://www.alibaba.com/product-detail/Koti-RF-Android-Supported-Touch-Screen_60179821348.html
+
+http://www.alibaba.com/product-detail/Hot-new-design1-gang-black-Remote_2023297781.html
