@@ -6,7 +6,9 @@ http://www.alibaba.com/product-detail/Glass-panel-touch-screen-switch-board_6019
 
 REQUIREMENTS
 
-1. The final switch board should be operated with nrf51822 with support for device firmware update(DFU) over the air(OTA)
+1. The final switch board should be operated with nrf51822 with support for device firmware update(DFU) over the air(OTA) [i.e nrf51822 module should be the brain of the switch board along with OTA-DFU support]
+
+2. Good signal range
 
 2. Should get state information. I.e. If the switch is turned on/off manually, the firmware should be able to enquire it so that mobile app can sync the change.
 
