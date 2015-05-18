@@ -14,6 +14,8 @@ REQUIREMENTS
 
 3. 4 switches + 1 socket + (regulator to a switch for fan speed control if possible)
 
+3. power consumption if possible
+
 4. capacitive touch
 
 5. Beautiful and LED backlit
