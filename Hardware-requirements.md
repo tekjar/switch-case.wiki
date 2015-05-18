@@ -22,4 +22,4 @@ REFERENCE DESIGNS:
 
 http://www.alibaba.com/product-detail/Koti-RF-Android-Supported-Touch-Screen_60179821348.html
 
-http://www.alibaba.com/product-detail/Hot-new-design1-gang-black-Remote_2023297781.html
+http://www.alibaba.com/product-detail/UK-EU-Standard-Broadlink-Remote-Control_1522276665.html?s=p
