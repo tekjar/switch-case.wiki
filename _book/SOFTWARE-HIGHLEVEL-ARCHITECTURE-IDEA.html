@@ -34,7 +34,7 @@
     <body>
         
         
-    <div class="book" data-level="2" data-basepath="." data-revision="Fri Aug 21 2015 10:14:40 GMT+0530 (IST)">
+    <div class="book" data-level="2" data-basepath="." data-revision="Fri Aug 21 2015 10:33:54 GMT+0530 (IST)">
     
 
 <div class="book-summary">
@@ -201,30 +201,36 @@
                     
                         <h1 id="design">DESIGN</h1>
 <ul>
-<li>[ ] Network communication should be very light weight. In Json, keep string lengths to minimum and use numbers where ever possible.</li>
-<li>[ ] While the client and esp are in local network, Communication flow will be like this: client -&gt; esp -&gt; cloud. Where as while client is on internet, client -&gt; cloud -&gt; chip</li>
-<li><p>[ ] All the switch-appliance mapping will be maintained in esp. Why??</p>
-</li>
+<li>Network communication should be very light weight. In Json, keep string lengths to minimum and use numbers where ever possible.</li>
+<li>While the client and esp are in local network, Communication flow will be like this: client -&gt; esp -&gt; cloud. Where as while client is on internet, client -&gt; cloud -&gt; chip</li>
+<li><p>All the switch-appliance mapping will be maintained in esp. Why??</p>
+<ul>
 <li><p>Multiple clients(mobile) should be in sync with this mapping. If one client changes the mapping, other clients should be notified. Maintaining this mapping in esp will help sending the notification to all the clients (through local network or through cloud)</p>
 </li>
 <li><p>No need to maintain the mapping info in every client. Info will be in one centralized location which is esp. All the clients can request this info instead of reimplementing this.</p>
 </li>
-<li><p>[ ] All the switch-state mapping should be maintained inside esp. Whyy??</p>
+</ul>
 </li>
+<li><p>All the switch-state mapping should be maintained inside esp. Whyy??</p>
+<ul>
 <li><p>Because state is an attribute of switch/appliance, not clients. </p>
 </li>
 <li><p>Client should first send request to switch board. Only when the request is successful, client will get ack-success and update the UI.</p>
 </li>
 <li><p>When a client send a req to change the state of an appliance, all the clients should be notified. This notification will be sent by the esp on successful change of the state (to cloud as well as local devices).</p>
 </li>
-<li><p>[ ] Direct point to point communication while in local network. And mqtt communication through cloud. Read the analysis below.</p>
+</ul>
 </li>
+<li><p>Direct point to point communication while in local network. And mqtt communication through cloud. Read the analysis below.</p>
+<ul>
 <li><p>MQTT QOS will help atleast once notification to all the clients on the internet. You don&apos;t need to implement anything specifically for this purpose.</p>
 </li>
 <li><p>Easy to publish notifications from/to all the internet connected devices.</p>
 </li>
 </ul>
-<p><img src="https://github.com/kteza1/hng-switchboard/blob/master/images/communication_architecture.png" alt="communication design"></p>
+</li>
+</ul>
+<p><img src="images/communication_architecture.png" alt="communication design"></p>
 
                     
                     </section>
