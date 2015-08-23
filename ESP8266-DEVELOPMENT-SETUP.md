@@ -18,7 +18,7 @@ make STANDALONE=n
 
 * Add following line to your .bashrc to add toolchain dir to `PATH`. 
 ```
-export PATH=[your esp-open-sdk directory]/bin:$PATH
+export PATH=[your esp-open-sdk/xtensa-lx106-elf]/bin:$PATH
 ```
 
 
