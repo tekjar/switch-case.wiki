@@ -1,5 +1,32 @@
-###MAC OSX YOSEMITE 10.10.4
+####INSTALLING TOOLCHAIN AND SDK
 ---
+
+#####UBUNTU
+
+* Install dependencies
+
+```
+sudo apt-get install make unrar autoconf automake libtool gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat-dev python sed git
+```
+
+* Clone below repo and build. This takes around one hour.
+```
+git clone https://github.com/pfalcon/esp-open-sdk.git
+cd esp-open-sdk
+make STANDALONE=n
+```
+
+* Add following line to your .bashrc to add toolchain dir to `PATH`. 
+```
+export PATH=[your esp-open-sdk directory]/bin:$PATH
+```
+
+
+
+####ACCESSING BOARD THROUGH SERIAL PORT
+---
+
+#####MAC OSX YOSEMITE 10.10.4
 
 * Install [USB-Serial driver](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 
@@ -10,13 +37,11 @@
 * For an IDE, you can use [ESPlorer](http://esp8266.ru/esplorer/)
 
 
-###LINUX UBUNTU 14.04
----
+#####LINUX UBUNTU 14.04
 
-No need to install any driver. Just follow steps 2 and 3 of mac osx section. ESPlorer seems to be not able to detect USB-Serial
+* No need to install any driver. Just follow steps 2 and 3 of mac osx section. ESPlorer seems to be not able to detect USB-Serial
 
 
-###WINDOWS 8
----
+#####WINDOWS 8
 
-To be updated
+* To be updated
