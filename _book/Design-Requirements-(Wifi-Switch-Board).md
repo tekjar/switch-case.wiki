@@ -1,5 +1,0 @@
-- [ ] Should take load of 3 lights and one fan (PWM control from long presses)
-- [ ] Beautiful Led backlit (Preferably RGB) capacitive touch glass 
-- [ ] Using ESP8266
-- [ ] Get power consumption if possible
-- [ ] Should get state information. I.e. If the switch is turned on/off manually, the firmware should be able to enquire it so that mobile app can sync the change.
