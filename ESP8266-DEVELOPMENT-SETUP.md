@@ -18,9 +18,17 @@ make STANDALONE=n
 
 * Add following line to your `.bashrc` to add toolchain dir to `PATH`. 
 ```
-export PATH={path to your esp-open-sdk}/xtensa-lx106-elf/bin:$PATH
-export ESP_INCLUDE={path to your esp-open-sdk}/sdk/include
-export ESP_LIBS={path to your esp-open-sdk}/sdk/lib
+export ESP_TOOLS={path to your esp-open-sdk folder}/xtensa-lx106-elf/bin
+export ESP_INCLUDE={path to your esp-open-sdk folder}/sdk/include
+export ESP_LIBS={path to your esp-open-sdk folder}/sdk/lib
+
+export PATH=$PATH:$ESP_TOOLS
+```
+
+* Test if everything is working fine. cd to `hng-switchboard/examples/blinky`
+```
+make
+sudo make flash  #Hold and release boot/IO button. Make sure the exports are working with sudo as well.
 ```
 
 
