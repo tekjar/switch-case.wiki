@@ -11,10 +11,11 @@ sudo apt-get install make unrar autoconf automake libtool gcc g++ gperf flex bis
 
 * Clone below repo and build. This takes around one hour.
 ```
-git clone --recursive https://github.com/kteza1/hng-switchboard.wiki.git
+git clone --recursive https://github.com/kteza1/hng-switchboard.git
 cd hng-switchboard/esp-open-sdk
 make STANDALONE=n
 ```
+* `sudo su`
 
 * Add following line to your `.bashrc` to add toolchain dir to `PATH`. 
 ```
