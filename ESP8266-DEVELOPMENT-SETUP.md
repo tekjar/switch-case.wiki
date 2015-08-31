@@ -17,11 +17,13 @@ make STANDALONE=n
 ```
 * `sudo su`
 
-* Add following line to your `.bashrc` to add toolchain dir to `PATH`. 
+* Add following lines to your `.bashrc`. 
 ```
-export ESP_TOOLS={path to your esp-open-sdk folder}/xtensa-lx106-elf/bin
-export ESP_INCLUDE={path to your esp-open-sdk folder}/sdk/include
-export ESP_LIBS={path to your esp-open-sdk folder}/sdk/lib
+ESP_OPEN_SDK=/home/ravitejareddy/Desktop/hng-switchboard/esp-open-sdk
+
+export ESP_TOOLS=$ESP_OPEN_SDK/xtensa-lx106-elf/bin
+export ESP_INCLUDE=$ESP_OPEN_SDK/sdk/include
+export ESP_LIBS=$ESP_OPEN_SDK/sdk/lib
 
 export PATH=$PATH:$ESP_TOOLS
 ```
