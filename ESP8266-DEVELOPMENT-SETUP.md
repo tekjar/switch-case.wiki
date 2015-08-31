@@ -19,7 +19,7 @@ make STANDALONE=n
 
 * Add following lines to your `.bashrc`. 
 ```
-ESP_OPEN_SDK=/home/ravitejareddy/Desktop/hng-switchboard/esp-open-sdk
+ESP_OPEN_SDK={path to your 'esp-open-sdk' folder}
 
 export ESP_TOOLS=$ESP_OPEN_SDK/xtensa-lx106-elf/bin
 export ESP_INCLUDE=$ESP_OPEN_SDK/sdk/include
