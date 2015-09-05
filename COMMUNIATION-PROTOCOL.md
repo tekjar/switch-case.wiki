@@ -105,6 +105,7 @@ For acknowledgement, Switchboard will send same JSON back to the client. When cl
 
 - [ ] Compact Json. Lite payload
 - [ ] Only 2 tags possible. **ON** and **OFF**. Easy to parse. Hence, Lite on ESP
+- [ ] ESP can know exact size of message it is going to receive. Hence can allocate a static buffer with required size.
 
 #####DISADVANTAGES
 
