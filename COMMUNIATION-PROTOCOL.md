@@ -38,7 +38,7 @@ Clients send following JSONs to switch board.
 #####DISADVANTAGES
 
 - [ ] Bigger payload on network
-- [ ] More json to parse for ESP. Hence a little heavy on ESP
+- [ ] So many tags in JSON. More json to parse for ESP. Hence, a little heavy on ESP
 
 
 #METHOD 2
