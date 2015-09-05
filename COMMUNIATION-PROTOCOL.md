@@ -48,14 +48,17 @@ Clients send following JSONs to switch board.
 Clients send following JSONs to switch board. Each bit will specify which specific switch to turn ON or OFF 
 
 ```
-switchboard
 {
-    "ON": 0b0000 0001       --> Switch on light 1
+    switchboard
+    {
+        "ON": 0b0000 0001       --> Switch on light 1
+    }
 }
-
-switchboard
 {
-    "OFF": 0b0000 0010      --> Switch off light 2
+    switchboard
+    {
+        "OFF": 0b0000 0010      --> Switch off light 2
+    }
 }
 ```
 
@@ -73,9 +76,11 @@ The following header file will define necessary macros
 Let's say client want to **turn on switch 3 and 5, turn off 6 and 7**. It'll send the below json to switch board
 
 ```
-switchboard
 {
-    "ON": SWITCH_3 | SWITCH_5, "OFF": SWITCH_6 | SWITCH_7
+    switchboard
+    {
+        "ON": SWITCH_3 | SWITCH_5, "OFF": SWITCH_6 | SWITCH_7
+    }
 }
 ```
 
