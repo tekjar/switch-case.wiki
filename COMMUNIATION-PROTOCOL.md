@@ -1,6 +1,51 @@
-#1
+#METHOD 1
 
-Clients can send following JSONs to switch board. Each bit will specify which specific switch to turn ON or OFF 
+####SET
+
+Clients send following JSONs to switch board.
+
+```
+{
+    "switchboard": {
+        "1": {
+          "mode": "set",
+          "value": 0,
+          "ack": "ok"
+        },
+        "2": {
+          "mode": "set",
+          "value": 0,
+          "ack": "ok"
+        },
+        "3": {
+          "mode": "set",
+          "value": 0,
+          "ack": "ok"
+        },
+        "4": {
+          "mode": "set",
+          "value": 0,
+          "ack": "ok"
+        }        
+    }
+}
+```
+
+#####ADVANTAGES
+
+- [ ] Very readable
+
+#####DISADVANTAGES
+
+- [ ] Bigger payload on network
+- [ ] More json to parse for ESP. Hence a little heavy on ESP
+
+
+#METHOD 2
+
+####SET
+
+Clients send following JSONs to switch board. Each bit will specify which specific switch to turn ON or OFF 
 
 ```
 switchboard
@@ -52,8 +97,15 @@ for JSON **OFF**. ESP will do
 STATUS & ~(value["OFF"])
 ```
 
-###ADVANTAGES
+####ACK
+
+For acknowledgement, Switchboard will send same JSON back to the client. When client receives the json, It will render the UI.
+
+#####ADVANTAGES
 
 - [ ] Compact Json. Lite payload
 - [ ] Only 2 tags possible. **ON** and **OFF**. Easy to parse. Hence, Lite on ESP
 
+#####DISADVANTAGES
+
+- [ ] Not very readable.
