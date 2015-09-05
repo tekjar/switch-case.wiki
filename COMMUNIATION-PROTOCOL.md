@@ -70,7 +70,7 @@ The following header file will define necessary macros
 #define SWITCH_4 (1 << 3)
 ```
 
-Let's say client want to turn on switch 3 and 5, turn off 6 and 7. It'll send the below json to switch board
+Let's say client want to **turn on switch 3 and 5, turn off 6 and 7**. It'll send the below json to switch board
 
 ```
 switchboard
