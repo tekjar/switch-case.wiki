@@ -4,7 +4,7 @@
 
 **Cloud platform for managing IoT data**
 * Microsoft (Azure IoT suite)
-* Intel (Bluemix)
+* IBM (Bluemix)
 * Amazon (lots of AWS services)
 * SAP
 * Google
